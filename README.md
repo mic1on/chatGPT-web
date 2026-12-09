@@ -1,3 +1,21 @@
+> ## ⚠️ 本项目已停止维护
+>
+> **最后更新：2023 年 4 月。本项目不再维护，不再接受功能请求、Issue 和 Pull Request。**
+>
+> 这是一个 2023 年初的 ChatGPT 私有化部署实验项目，仅作历史存档保留。它面向的是 `gpt-3.5-turbo` 刚发布那个时代的 OpenAI API，放到今天已经不能按原样使用：
+>
+> - **默认模型已下线。** 默认配置用的是 `text-davinci-003`，这类 completions 模型已被 OpenAI 下线，克隆下来直接跑是跑不通的；仓库里只有 `gpt-3.5-turbo` 那条调用链还有参考价值。
+> - **余额显示已失效。** 页面顶部的「当前余额」依赖 `dashboard/billing/credit_grants` 接口，该接口已被 OpenAI 调整，基本取不到数据。
+> - **前端传 Key 的方式不再安全。** 项目没有任何鉴权，API Key 由浏览器端输入、存在 localStorage、随请求头直传后端。当年这么做是为了让 Key 不写进前端代码，但以今天的标准，把 Key 交给浏览器页面保管是不安全的。**请不要再把本项目部署到公网。**
+>
+> 为什么停：OpenAI 的 API 已经演进到完全不同的形态，而这个项目的前端直传 Key 架构也已经不符合现在的安全要求。与其留一个「看起来还能用」的仓库误导后来的人，不如把状态写清楚。
+>
+> 如果你只是想看看 FastAPI + Vue3 怎么串一个对话界面，代码仍然可以读。如果你要一个能真正用的 ChatGPT 前端，请改用仍在维护的项目。
+>
+> 感谢这 688 个 star 和 240 次 fork，也感谢所有提过 issue 和 PR 的朋友。
+>
+> **Unmaintained.** Last updated April 2023. This is an archived 2023 experiment for self-hosting a ChatGPT UI on FastAPI + Vue 3, built for the `gpt-3.5-turbo`-era API. The default models have been retired by OpenAI, the billing endpoint no longer works, and passing an API key from the browser is no longer considered safe — do not deploy this publicly. Issues and PRs are not accepted.
+
 ## ChatGPT-WEB
 
 ![](https://miclon-job.oss-cn-hangzhou.aliyuncs.com/img/20230306213958.png)
